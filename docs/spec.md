@@ -28,8 +28,8 @@ good file with an error body, or littering the project with scratch files.
 
 ## Solution
 
-One agent skill, `mermaid-api`, in a new public repo `Mermaid-Chart/skills`,
-labelled beta. It is a thin reference: what the API is for, how to authenticate,
+One agent skill, `mermaid-api`, in a new public repo `Mermaid-Chart/skills`.
+It is a thin reference: what the API is for, how to authenticate,
 one line per endpoint, what each call costs, and where the live schemas are. It
 also walks the user through key setup. Calls are plain `curl`; there is no CLI.
 An experiment in Claude Code and Codex against the test service gates
@@ -77,7 +77,7 @@ publishing, and decides whether a CLI is needed after all.
 
 ### Content of SKILL.md
 
-- What Mermaid API is for and when to use it; that it is beta.
+- What Mermaid API is for and when to use it.
 - Base URL `https://api.mermaid.ai`, overridden by `MERMAID_API_URL`.
 - Authentication as below.
 - One line per `/v1` endpoint (`validate`, `render`, `generate`, `repair`,
@@ -182,7 +182,7 @@ against a CLI.
 
 ## Further Notes
 
-- The API is beta and says not to build production dependencies on it; the
-  skill says so too, and the drift job is how we learn of breaking changes.
+- The API is generally available; the drift job is how we learn of changes to
+  documented paths or costs.
 - `jq` ships with macOS 15 and later and most Linux distributions; how often the
   fallback is needed is one of the experiment's observations.

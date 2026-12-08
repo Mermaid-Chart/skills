@@ -6,9 +6,7 @@ description: Validate and render Mermaid diagrams to SVG, PNG, PDF or ASCII text
 # Mermaid API
 
 Mermaid API validates and renders Mermaid diagrams over HTTP, and asks Mermaid
-AI to generate or repair diagram code. It is in beta: fields, limits and the
-latest Mermaid version can change, so tell the user not to build a production
-dependency on it.
+AI to generate or repair diagram code.
 
 Every call below is plain `curl` from the shell. Start every command with this
 preamble; shell variables do not carry over between your commands. It sets the
